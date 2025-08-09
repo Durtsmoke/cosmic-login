@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fce205; 
+    font-family: 'Bangers', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.comic-login {
+    background: white;
+    border: 5px solid black;
+    padding: 30px;
+    width: 320px;
+    box-shadow: 8px 8px 0px #000;
+    text-align: center;
+}
+
+.speech-bubble {
+    background: #ff3131;
+    color: white;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    position: relative;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.speech-bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 10px;
+    border-style: solid;
+    border-color: #ff3131 transparent transparent transparent;
+}
+
+.tagline {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2rem;
+    border: 3px solid black;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+button {
+    background: #00aaff;
+    color: white;
+    padding: 10px 15px;
+    font-size: 1.4rem;
+    border: 3px solid black;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #ff3131;
+    transform: scale(1.05);
+}
+
+/* ===== Responsive Styling ===== */
+@media (max-width: 550px) {
+    body {
+        padding: 15px;
+    }
+
+    .comic-login {
+        padding: 20px;
+        max-width: 100%;
+        box-shadow: 5px 5px 0px #000;
+    }
+
+    .speech-bubble {
+        font-size: 1.8rem;
+        padding: 8px 16px;
+    }
+
+    .tagline {
+        font-size: 1.2rem;
+    }
+
+    .input-group input,
+    button {
+        font-size: 1rem;
+        padding: 8px;
+    }
+}
